@@ -56,7 +56,7 @@ hl.window_rule({
 
 hl.layer_rule({
     match = { namespace = "^(quickshell)$" },
-    no_anim = true
+    no_anim = false
 })
 
 hl.layer_rule({
@@ -64,7 +64,7 @@ hl.layer_rule({
     match = {
       namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
     },
-    no_anim = true,
+    no_anim = false,
     ignore_alpha = 0.5,
     blur = true,
     blur_popups = true,

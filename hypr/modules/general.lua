@@ -4,7 +4,7 @@ hl.config(
 
 			allow_tearing = false,
 
-			border_size = 0,
+			border_size = 2,
 			resize_on_border = true,
 
 			gaps_in = 6,
@@ -14,8 +14,7 @@ hl.config(
 			locale = "en_US",
 
 			col = {
-				active_border = "rgb(000000)",
-				inactive_border = "rgba(00000000)",
+
 			},
 
 			snap = {
@@ -24,8 +23,8 @@ hl.config(
 		},
 		
 		decoration = {
-			rounding = 16,
-			rounding_power = 3,
+			rounding = 0,
+			rounding_power = 1,
 			active_opacity = 1.0,
 			inactive_opacity = 1.0,
 			dim_inactive = false,

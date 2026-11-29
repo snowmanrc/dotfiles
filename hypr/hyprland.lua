@@ -14,3 +14,6 @@ require("modules.layout")
 require("modules.animations")
 require("modules.rules")
 
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()

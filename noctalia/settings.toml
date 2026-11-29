@@ -1,4 +1,4 @@
-config_version = 16
+config_version = 20
 
 [accessibility]
 ui_scale = 1.2500000111758709
@@ -10,7 +10,13 @@ enable_screenshot_sounds = false
 order = [ "main" ]
 
     [bar.main]
+    border = "secondary_container"
+    capsule_fill = "primary_container"
+    capsule_foreground = "on_primary_container"
+    capsule_radius = 0
+    capsule_thickness = 0.65999998897314072
     center = [ "workspaces" ]
+    compositor_blur = false
     end = [
         "widget",
         "screenshot",
@@ -29,7 +35,7 @@ order = [ "main" ]
     margin_ends = 8
     padding = 23
     position = "bottom"
-    radius = 18
+    radius = 0
     scale = 1.2000000104308128
     shadow = false
     start = [ "launcher", "clock", "media" ]
@@ -52,6 +58,9 @@ sidebar = "full"
 sidebar_section = "full"
 width = 750
 
+    [control_center.calendar]
+    show_week_numbers = true
+
     [[control_center.shortcuts]]
     type = "wifi"
 
@@ -72,6 +81,10 @@ width = 750
 
 [desktop_widgets]
 enabled = false
+
+[hooks]
+session_unlocked = "notify-send \"archstation\" \"Welcome back, snowmanrc!\""
+started = "notify-send \"archstation\" \"Hello, snowmanrc!\""
 
 [hot_corners]
 delay_ms = 350
@@ -113,26 +126,61 @@ pre_action_fade_seconds = 0
 address = "Lahore, Pakistan"
 
 [lockscreen]
+blur_intensity = 0.54999998770654202
 blurred_desktop = true
 fingerprint = false
+tint_intensity = 0.5599999874830246
 transition = [ "melt" ]
-transition_duration = 1200
 
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002" ]
+widget_order = [
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-login-box@HDMI-A-1"
+]
 
     [lockscreen_widgets.grid]
     cell_size = 24
     major_interval = 4
     visible = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
+    cx = 512.0
+    cy = 586.0
+    output = "HDMI-A-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 150.0
+    box_width = 810.0
     cx = 960.0
-    cy = 828.0
+    cy = 855.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -142,25 +190,26 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface"
         background_opacity = 1.0
-        background_radius = 15.0
+        background_radius = 7.0
         center_password_text = true
-        input_opacity = 0.67000000000000004
-        input_radius = 7.0
+        input_opacity = 0.0
+        input_radius = 8.0
         layout = "regular"
         show_caps_lock = true
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
-        show_password_reveal = false
-        show_session_buttons = true
-        show_unlock_hint = false
-        show_weather = false
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = false
+        show_unlock_hint = true
+        show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 358.10546875
-    box_width = 588.5185546875
+    box_height = 432.0
+    box_width = 576.0
     cx = 960.0
-    cy = 311.052734375
+    cy = 300.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -169,8 +218,8 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
         background_opacity = 0.0
-        background_padding = 0
-        background_radius = 0
+        background_padding = 27
+        background_radius = 32
         center_text = true
         clock_style = "digital"
         color = "primary"
@@ -178,10 +227,10 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
         shadow = false
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 38.0859375
-    box_width = 218.28515625
+    box_height = 0.0
+    box_width = 0.0
     cx = 960.0
-    cy = 439.04296875
+    cy = 437.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -190,12 +239,10 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
         background = false
-        background_opacity = 1.0
+        background_opacity = 0.0
         color = "tertiary"
-        description = ""
-        font_family = "Iosevka"
         shadow = false
-        title = "Hello World"
+        title = "Another One Bites the Dust"
 
 [nightlight]
 enabled = true
@@ -224,7 +271,7 @@ enabled = [ "oldirtty/color_picker" ]
 avatar_path = "/home/snowmanrc/Pictures/snow.png"
 button_borders = false
 card_borders = false
-corner_radius_scale = 2.0
+corner_radius_scale = 0.0
 font_family = "Iosevka"
 input_borders = false
 panel_anchor_bar = "main"
@@ -243,21 +290,22 @@ show_close_buttons = false
     show_navigation_labels = false
     sort_by_usage = false
     track_usage = false
+    width = 700
 
     [shell.panel]
-    border_color = "primary"
-    border_width = 2.0
-    borders = false
+    border_color = "secondary_container"
+    border_width = 1.5
     clipboard_placement = "attached"
+    clipboard_position = "auto"
+    control_center_position = "center"
     floating_offset = 0
     launcher_placement = "attached"
+    launcher_position = "bottom_center"
     polkit_placement = "attached"
+    polkit_position = "auto"
     session_position = "center"
-    transparency_mode = "soft"
-    wallpaper_position = "center"
 
     [shell.screen_corners]
-    enabled = true
     size = 42
 
     [shell.screenshot]
@@ -319,19 +367,26 @@ show_close_buttons = false
     show_all_outputs = false
 
 [theme]
-builtin = "Noctalia"
-community_palette = "Spiderman"
+builtin = "Rosé Pine"
+community_palette = "Aura"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "kcolorscheme", "qt" ]
+    builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt" ]
 
 [wallpaper]
 directory = "/home/snowmanrc/Pictures/Wallpapers"
+edge_smoothness = 0.30999999307096004
 transition = [ "melt" ]
+transition_duration = 2000
 transition_on_startup = true
+
+    [wallpaper.automation]
+    interval_seconds = 1
+    order = "alphabetical"
+    recursive = true
 
     [wallpaper.default]
     path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
