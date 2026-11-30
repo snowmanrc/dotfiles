@@ -1,68 +1,68 @@
 [colors.primary]
-background = '#1c1d21'
-foreground = '#f2f2f3'
+background = '#121315'
+foreground = '#e3e2e5'
 
 [colors.cursor]
-text = '#1c1d21'
-cursor = '#f2f2f3'
+text = '#121315'
+cursor = '#e3e2e5'
 
 [colors.vi_mode_cursor]
-text = '#1c1d21'
-cursor = '#989eb3'
+text = '#121315'
+cursor = '#b0c8ec'
 
 [colors.search.matches]
-foreground = '#26272c'
-background = '#978fa3'
+foreground = '#43474d'
+background = '#e0bae2'
 
 [colors.search.focused_match]
-foreground = '#26272c'
-background = '#989eb3'
+foreground = '#43474d'
+background = '#b0c8ec'
 
 [colors.footer_bar]
-foreground = '#26272c'
-background = '#e4e5e7'
+foreground = '#43474d'
+background = '#e3e2e5'
 
 [colors.hints.start]
-foreground = '#26272c'
-background = '#8d8da5'
+foreground = '#43474d'
+background = '#bfc7d7'
 
 [colors.hints.end]
-foreground = '#26272c'
-background = '#8d8da5'
+foreground = '#43474d'
+background = '#bfc7d7'
 
 [colors.selection]
-text = '#b0b1b5'
-background = '#26272c'
+text = '#c4c6ce'
+background = '#43474d'
 
 
 [colors.normal]
-black   = '#26272c'
-red     = '#fd4663'
-green   = '#989eb3'
-yellow  = '#978aa3'
-blue    = '#ab8a8c'
-magenta = '#b6bac9'
-cyan    = '#e5e4f4'
-white   = '#b0b1b5'
+black   = '#43474d'
+red     = '#ffb4ab'
+green   = '#b0c8ec'
+yellow  = '#c6c5d8'
+blue    = '#e0bae2'
+magenta = '#9ccfd7'
+cyan    = '#b6cbc6'
+white   = '#c4c6ce'
 
 
 [colors.bright]
-black   = '#66686e'
-red     = '#ff6a7b'
-green   = '#a4aecd'
-yellow  = '#aa98bc'
-blue    = '#c4969a'
-magenta = '#c4cbe0'
-cyan    = '#f8f5ff'
-white   = '#f2f2f3'
+black   = '#8e9198'
+red     = '#ffcbc5'
+green   = '#bfd9ff'
+yellow  = '#d5d5f1'
+blue    = '#fac5ff'
+magenta = '#95e4f0'
+cyan    = '#beded7'
+white   = '#e3e2e5'
 
 
 [colors.dim]
-black   = '#26272c'
-red     = '#fd4663'
-green   = '#989eb3'
-yellow  = '#978aa3'
-blue    = '#ab8a8c'
-magenta = '#b6bac9'
-cyan    = '#e5e4f4'
-white   = '#b0b1b5'
+black   = '#43474d'
+red     = '#ffb4ab'
+green   = '#b0c8ec'
+yellow  = '#c6c5d8'
+blue    = '#e0bae2'
+magenta = '#9ccfd7'
+cyan    = '#b6cbc6'
+white   = '#c4c6ce'

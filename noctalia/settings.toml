@@ -12,9 +12,9 @@ order = [ "main" ]
     [bar.main]
     border = "surface_container"
     border_width = 2.5
-    capsule_fill = "primary_container"
-    capsule_foreground = "on_primary_container"
-    capsule_radius = 0
+    capsule_opacity = 0.54999998770654202
+    capsule_padding = 8.0
+    capsule_radius = 6
     capsule_thickness = 0.65999998897314072
     center = [ "workspaces" ]
     compositor_blur = false
@@ -32,10 +32,11 @@ order = [ "main" ]
         "battery",
         "session"
     ]
+    font_family = "Iosevka"
     margin_edge = 8
     margin_ends = 8
     padding = 23
-    radius = 0
+    radius = 20
     scale = 1.2000000104308128
     shadow = false
     start = [ "launcher", "clock", "media" ]
@@ -278,8 +279,7 @@ enabled = [ "oldirtty/color_picker" ]
 avatar_path = "/home/snowmanrc/Pictures/snow.png"
 button_borders = false
 card_borders = false
-circular_avatar = false
-corner_radius_scale = 0.0
+corner_radius_scale = 1.5000000223517418
 font_family = "Iosevka"
 input_borders = false
 panel_anchor_bar = "main"
@@ -314,7 +314,8 @@ show_close_buttons = false
     wallpaper_show_names = false
 
     [shell.screen_corners]
-    size = 15
+    enabled = true
+    size = 41
 
     [shell.screenshot]
     confirm_region = true
@@ -376,10 +377,10 @@ show_close_buttons = false
 
 [theme]
 builtin = "Catppuccin"
-community_palette = "Jiva Paper"
+community_palette = "Kanagawa Dragon"
 mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "muted"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt" ]
@@ -397,13 +398,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/snowmanrc/Pictures/Wallpapers/738998.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
 
     [wallpaper.last]
-    path = "/home/snowmanrc/Pictures/Wallpapers/738998.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/snowmanrc/Pictures/Wallpapers/738998.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
 
 [widget.clock]
 font_scale = 0.97999999999999998
