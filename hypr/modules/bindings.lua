@@ -1,5 +1,5 @@
 
--- Apps and Menus
+-- Shell
 
 hl.bind(
     "SUPER + T",
@@ -46,6 +46,15 @@ hl.bind(
     hl.dsp.exec_cmd("noctalia msg window-switcher")
 )
 
+hl.bind(
+    "SUPER + I",
+    hl.dsp.exec_cmd("noctalia msg bar-toggle main")
+)
+
+hl.bind(
+    "SUPER + L",
+    hl.dsp.exec_cmd("noctalia msg session lock")
+)
 
 -- Window Management
 

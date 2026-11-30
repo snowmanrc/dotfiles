@@ -10,6 +10,7 @@ enable_screenshot_sounds = false
 order = [ "main" ]
 
     [bar.main]
+    auto_hide_reserve_space = true
     border = "surface_container"
     border_width = 2.5
     capsule_opacity = 0.54999998770654202
@@ -36,11 +37,11 @@ order = [ "main" ]
     margin_edge = 8
     margin_ends = 8
     padding = 23
-    radius = 20
+    radius = 18
     scale = 1.2000000104308128
     shadow = false
     start = [ "launcher", "clock", "media" ]
-    thickness = 52
+    thickness = 50
     widget_spacing = 16
 
         [bar.main.dead_zone.actions]
@@ -315,7 +316,7 @@ show_close_buttons = false
 
     [shell.screen_corners]
     enabled = true
-    size = 41
+    size = 36
 
     [shell.screenshot]
     confirm_region = true
@@ -398,13 +399,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
 
     [wallpaper.last]
-    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
 
 [widget.clock]
 font_scale = 0.97999999999999998
