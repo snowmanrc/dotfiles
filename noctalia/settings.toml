@@ -10,7 +10,8 @@ enable_screenshot_sounds = false
 order = [ "main" ]
 
     [bar.main]
-    border = "secondary_container"
+    border = "surface_container"
+    border_width = 2.5
     capsule_fill = "primary_container"
     capsule_foreground = "on_primary_container"
     capsule_radius = 0
@@ -34,7 +35,6 @@ order = [ "main" ]
     margin_edge = 8
     margin_ends = 8
     padding = 23
-    position = "bottom"
     radius = 0
     scale = 1.2000000104308128
     shadow = false
@@ -82,6 +82,10 @@ width = 750
 [desktop_widgets]
 enabled = false
 
+[dock]
+show_dots = true
+smart_auto_hide = true
+
 [hooks]
 session_unlocked = "notify-send \"archstation\" \"Welcome back, snowmanrc!\""
 started = "notify-send \"archstation\" \"Hello, snowmanrc!\""
@@ -126,11 +130,12 @@ pre_action_fade_seconds = 0
 address = "Lahore, Pakistan"
 
 [lockscreen]
-blur_intensity = 0.54999998770654202
+blur_intensity = 0.48999998904764652
 blurred_desktop = true
 fingerprint = false
-tint_intensity = 0.5599999874830246
+tint_intensity = 0.28999999351799488
 transition = [ "melt" ]
+transition_duration = 2000
 
 [lockscreen_widgets]
 enabled = true
@@ -251,11 +256,13 @@ enabled = true
 background_opacity = 0.99999997764825821
 border_color = "surface_container"
 follow_focused_output = true
+layer = "overlay"
 position = "bottom_right"
 
 [osd]
-background_opacity = 0.79999998211860657
+background_opacity = 0.99999997764825821
 border_color = "surface_container"
+hide_delay_ms = 1500
 offset_x = 1
 offset_y = 25
 scale = 1.1500000096857548
@@ -290,13 +297,11 @@ show_close_buttons = false
     fetch_exchange_rates = false
     layout = "simple"
     show_navigation_labels = false
-    sort_by_usage = false
-    track_usage = false
     width = 700
 
     [shell.panel]
-    border_color = "secondary_container"
-    border_width = 1.5
+    border_color = "surface_container"
+    border_width = 2.0
     clipboard_placement = "attached"
     clipboard_position = "auto"
     control_center_position = "center"
@@ -306,9 +311,10 @@ show_close_buttons = false
     polkit_placement = "attached"
     polkit_position = "auto"
     session_position = "center"
+    wallpaper_show_names = false
 
     [shell.screen_corners]
-    size = 42
+    size = 15
 
     [shell.screenshot]
     confirm_region = true
@@ -373,7 +379,7 @@ builtin = "Catppuccin"
 community_palette = "Jiva Paper"
 mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt" ]

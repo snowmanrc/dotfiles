@@ -4,7 +4,7 @@ hl.config(
 
 			allow_tearing = false,
 
-			border_size = 0,
+			border_size = 3,
 			resize_on_border = true,
 
 			gaps_in = 6,
