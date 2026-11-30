@@ -271,6 +271,7 @@ enabled = [ "oldirtty/color_picker" ]
 avatar_path = "/home/snowmanrc/Pictures/snow.png"
 button_borders = false
 card_borders = false
+circular_avatar = false
 corner_radius_scale = 0.0
 font_family = "Iosevka"
 input_borders = false
@@ -287,6 +288,7 @@ show_close_buttons = false
     category_icons_only = true
     default_view = "all"
     fetch_exchange_rates = false
+    layout = "simple"
     show_navigation_labels = false
     sort_by_usage = false
     track_usage = false
@@ -367,14 +369,14 @@ show_close_buttons = false
     show_all_outputs = false
 
 [theme]
-builtin = "Rosé Pine"
-community_palette = "Aura"
+builtin = "Catppuccin"
+community_palette = "Jiva Paper"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt" ]
+    builtin_ids = [ "alacritty", "gtk3", "gtk4", "hyprland", "kcolorscheme", "qt" ]
 
 [wallpaper]
 directory = "/home/snowmanrc/Pictures/Wallpapers"
@@ -389,13 +391,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
+    path = "/home/snowmanrc/Pictures/Wallpapers/738998.png"
 
     [wallpaper.last]
-    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
+    path = "/home/snowmanrc/Pictures/Wallpapers/738998.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
+    path = "/home/snowmanrc/Pictures/Wallpapers/738998.png"
 
 [widget.clock]
 font_scale = 0.97999999999999998

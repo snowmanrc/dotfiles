@@ -1,4 +1,5 @@
 [general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
 
 [window]
 
@@ -10,7 +11,7 @@ dynamic_title = true
 
 [font]
 normal = { family = "Iosevka", style = "Regular"}
-size = 13
+size = 14
 
 
 [cursor]
