@@ -37,7 +37,6 @@ order = [ "main" ]
     margin_edge = 8
     margin_ends = 8
     padding = 23
-    radius = 18
     scale = 1.2000000104308128
     shadow = false
     start = [ "launcher", "clock", "media" ]
@@ -257,9 +256,10 @@ enabled = true
 [notification]
 background_opacity = 0.99999997764825821
 border_color = "surface_container"
+border_width = 2.0
 follow_focused_output = true
 layer = "overlay"
-position = "bottom_right"
+width = 400
 
 [osd]
 background_opacity = 0.99999997764825821
@@ -280,7 +280,7 @@ enabled = [ "oldirtty/color_picker" ]
 avatar_path = "/home/snowmanrc/Pictures/snow.png"
 button_borders = false
 card_borders = false
-corner_radius_scale = 1.5000000223517418
+corner_radius_scale = 0.80000001192092896
 font_family = "Iosevka"
 input_borders = false
 panel_anchor_bar = "main"
@@ -377,8 +377,8 @@ show_close_buttons = false
     show_all_outputs = false
 
 [theme]
-builtin = "Catppuccin"
-community_palette = "Kanagawa Dragon"
+builtin = "Noctalia"
+community_palette = "Tokyo Night Moon"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
