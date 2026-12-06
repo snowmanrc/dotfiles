@@ -23,14 +23,14 @@ hl.config(
 		},
 		
 		decoration = {
-			rounding = 6,
+			rounding = 16,
 			rounding_power = 3,
 			active_opacity = 1.0,
 			inactive_opacity = 1.0,
-			dim_inactive = false,
+			dim_inactive = true,
 			dim_modal = true,
 			dim_special = 0.2,
-			dim_strength = 0.1,
+			dim_strength = 0.15,
 
 			blur = {
 				enabled = true,

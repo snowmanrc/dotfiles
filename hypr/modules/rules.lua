@@ -52,6 +52,16 @@ hl.window_rule({
     size = { 760, 540 },
 })
 
+hl.window_rule({
+    match = { 
+        class = "xdg-desktop-portal-gtk" 
+    },
+    float = true,
+    size = { 1200, 800 },
+    center = true,
+})
+
+
 -- Layer Rules
 
 hl.layer_rule({
