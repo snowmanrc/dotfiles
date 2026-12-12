@@ -283,7 +283,7 @@ button_borders = false
 card_borders = false
 corner_radius_scale = 2.0
 font_family = "Iosevka"
-input_borders = false
+input_borders =  false
 panel_anchor_bar = "main"
 password_style = "random"
 polkit_agent = true
@@ -401,13 +401,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
 
     [wallpaper.last]
-    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/snowmanrc/Pictures/Wallpapers/city.png"
+    path = "/home/snowmanrc/Pictures/Wallpapers/tokyo.jpg"
 
 [widget.clock]
 font_scale = 0.98
